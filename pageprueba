@@ -1,0 +1,332 @@
+export default function EnterpriseAILanding() {
+  return (
+    <div className="bg-black text-white min-h-screen overflow-x-hidden font-sans">
+      {/* Background Effects */}
+      <div className="fixed inset-0 -z-10">
+        <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-cyan-500/20 blur-3xl rounded-full" />
+        <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-violet-500/20 blur-3xl rounded-full" />
+      </div>
+
+      {/* Navbar */}
+      <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl border-b border-white/10 bg-black/30">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 to-violet-500 bg-clip-text text-transparent">
+              AI Business Labs
+            </h1>
+          </div>
+
+          <nav className="hidden md:flex gap-8 text-sm text-white/80">
+            <a href="#services" className="hover:text-cyan-400 transition">Servicios</a>
+            <a href="#solutions" className="hover:text-cyan-400 transition">Soluciones</a>
+            <a href="#dashboard" className="hover:text-cyan-400 transition">Analytics</a>
+            <a href="#contact" className="hover:text-cyan-400 transition">Contacto</a>
+          </nav>
+
+          <button className="px-5 py-2 rounded-full bg-cyan-500 hover:bg-cyan-400 transition font-medium text-black">
+            Solicitar Demo
+          </button>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="relative min-h-screen flex items-center justify-center px-6 pt-28">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 text-cyan-300 text-sm mb-8">
+              Inteligencia Artificial Empresarial
+            </div>
+
+            <h1 className="text-5xl md:text-7xl font-black leading-tight mb-8">
+              Transformamos
+              <span className="block bg-gradient-to-r from-cyan-400 via-blue-400 to-violet-500 bg-clip-text text-transparent">
+                datos en decisiones inteligentes
+              </span>
+            </h1>
+
+            <p className="text-xl text-white/70 leading-relaxed mb-10 max-w-xl">
+              Soluciones avanzadas de Inteligencia de Negocios y agentes de Machine Learning para el sector financiero y comercial.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <button className="px-8 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-black font-semibold transition shadow-2xl shadow-cyan-500/30">
+                Solicitar Demo
+              </button>
+
+              <button className="px-8 py-4 rounded-2xl border border-white/10 hover:border-cyan-400/40 bg-white/5 backdrop-blur-xl transition">
+                Ver Soluciones
+              </button>
+            </div>
+          </div>
+
+          {/* Dashboard Mockup */}
+          <div className="relative">
+            <div className="absolute inset-0 bg-cyan-500/20 blur-3xl rounded-full" />
+
+            <div className="relative backdrop-blur-2xl bg-white/5 border border-white/10 rounded-3xl p-6 shadow-2xl overflow-hidden">
+              <div className="flex justify-between items-center mb-6">
+                <div>
+                  <p className="text-white/50 text-sm">AI Analytics Engine</p>
+                  <h3 className="text-2xl font-bold">Financial Intelligence</h3>
+                </div>
+
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-400 to-violet-500 flex items-center justify-center text-black font-black">
+                  AI
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 mb-6">
+                <div className="bg-black/40 rounded-2xl p-5 border border-white/5">
+                  <p className="text-white/50 text-sm">Predicción</p>
+                  <h2 className="text-3xl font-black text-cyan-400">98.4%</h2>
+                </div>
+
+                <div className="bg-black/40 rounded-2xl p-5 border border-white/5">
+                  <p className="text-white/50 text-sm">Automatización</p>
+                  <h2 className="text-3xl font-black text-violet-400">24/7</h2>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                <div className="h-4 rounded-full bg-white/10 overflow-hidden">
+                  <div className="h-full w-[85%] bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full animate-pulse" />
+                </div>
+
+                <div className="h-4 rounded-full bg-white/10 overflow-hidden">
+                  <div className="h-full w-[65%] bg-gradient-to-r from-violet-400 to-pink-500 rounded-full animate-pulse" />
+                </div>
+
+                <div className="h-4 rounded-full bg-white/10 overflow-hidden">
+                  <div className="h-full w-[92%] bg-gradient-to-r from-cyan-400 to-violet-500 rounded-full animate-pulse" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-32 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">
+              Servicios
+            </p>
+
+            <h2 className="text-5xl font-black mb-6">
+              Soluciones impulsadas por IA
+            </h2>
+
+            <p className="text-white/60 max-w-2xl mx-auto text-lg">
+              Transformamos organizaciones mediante inteligencia artificial, automatización y analítica avanzada.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            {[
+              {
+                title: "Business Intelligence",
+                items: ["Dashboards Ejecutivos", "KPIs en tiempo real", "ETL & Data Warehouse", "Visualización avanzada"]
+              },
+              {
+                title: "Agentes Machine Learning",
+                items: ["Predicción financiera", "Detección de fraude", "Agentes inteligentes", "Modelos predictivos"]
+              },
+              {
+                title: "Automatización Empresarial",
+                items: ["Procesos automáticos", "Integraciones IA", "IA Conversacional", "Workflows inteligentes"]
+              }
+            ].map((service, index) => (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-2xl p-8 hover:border-cyan-400/40 transition duration-500"
+              >
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition bg-gradient-to-br from-cyan-500/10 to-violet-500/10" />
+
+                <div className="relative z-10">
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-r from-cyan-400 to-violet-500 mb-6" />
+
+                  <h3 className="text-2xl font-bold mb-6">{service.title}</h3>
+
+                  <ul className="space-y-4 text-white/70">
+                    {service.items.map((item, idx) => (
+                      <li key={idx} className="flex items-center gap-3">
+                        <div className="w-2 h-2 rounded-full bg-cyan-400" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Story Scroll */}
+      <section className="relative py-40">
+        <div className="sticky top-24 px-6">
+          <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-6">
+                Inteligencia Predictiva
+              </p>
+
+              <h2 className="text-5xl font-black leading-tight mb-8">
+                Analítica en tiempo real para decisiones estratégicas
+              </h2>
+
+              <div className="space-y-6 text-white/70 text-lg leading-relaxed">
+                <p>
+                  Automatizamos procesos financieros utilizando modelos de Machine Learning entrenados para optimizar resultados empresariales.
+                </p>
+
+                <p>
+                  Detectamos patrones, anomalías y oportunidades de crecimiento mediante inteligencia artificial avanzada.
+                </p>
+
+                <p>
+                  Nuestra plataforma integra datos financieros, comerciales y operativos en un único ecosistema inteligente.
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-6">
+              {[85, 72, 94].map((value, idx) => (
+                <div key={idx} className="bg-white/5 border border-white/10 rounded-3xl p-6 backdrop-blur-xl">
+                  <div className="flex justify-between mb-4">
+                    <span className="text-white/60">Modelo Predictivo {idx + 1}</span>
+                    <span className="text-cyan-400 font-bold">{value}%</span>
+                  </div>
+
+                  <div className="h-3 bg-white/10 rounded-full overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-violet-500"
+                      style={{ width: `${value}%` }}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Use Cases */}
+      <section id="solutions" className="py-32 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-black mb-6">Casos de Uso Empresarial</h2>
+            <p className="text-white/60 text-lg max-w-3xl mx-auto">
+              Aplicaciones reales de IA y Business Intelligence para organizaciones modernas.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              "Detección de Fraude",
+              "Scoring Crediticio",
+              "Forecast Financiero",
+              "Predicción de Ventas",
+              "Automatización de Cobranza",
+              "Segmentación de Clientes",
+              "Recomendaciones IA",
+              "Analytics Comercial"
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                className="group p-8 rounded-3xl border border-white/10 bg-white/5 hover:bg-white/10 transition backdrop-blur-xl"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-400 to-violet-500 mb-6 group-hover:scale-110 transition" />
+                <h3 className="text-xl font-bold leading-snug">{item}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Metrics */}
+      <section id="dashboard" className="py-32 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="rounded-[40px] border border-white/10 bg-gradient-to-br from-cyan-500/10 to-violet-500/10 backdrop-blur-3xl p-12 overflow-hidden relative">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(34,211,238,0.2),transparent_30%)]" />
+
+            <div className="relative z-10">
+              <div className="text-center mb-16">
+                <h2 className="text-5xl font-black mb-6">
+                  Métricas de Impacto
+                </h2>
+
+                <p className="text-white/60 text-lg max-w-2xl mx-auto">
+                  Resultados tangibles mediante automatización inteligente y analítica avanzada.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                {[
+                  ["+85%", "Eficiencia Operativa"],
+                  ["-60%", "Tiempo Operativo"],
+                  ["+40%", "Crecimiento Analítico"],
+                  ["24/7", "Automatización IA"]
+                ].map((metric, idx) => (
+                  <div key={idx} className="text-center p-8 rounded-3xl bg-black/30 border border-white/10">
+                    <h3 className="text-5xl font-black bg-gradient-to-r from-cyan-400 to-violet-500 bg-clip-text text-transparent mb-4">
+                      {metric[0]}
+                    </h3>
+
+                    <p className="text-white/60 text-lg">{metric[1]}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section id="contact" className="py-32 px-6">
+        <div className="max-w-5xl mx-auto text-center rounded-[40px] border border-cyan-400/20 bg-gradient-to-br from-cyan-500/10 to-violet-500/10 backdrop-blur-3xl p-16 relative overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(circle,_rgba(34,211,238,0.15),transparent_50%)]" />
+
+          <div className="relative z-10">
+            <h2 className="text-5xl md:text-6xl font-black leading-tight mb-8">
+              Impulsa tu empresa con Inteligencia Artificial
+            </h2>
+
+            <p className="text-xl text-white/70 mb-12 max-w-3xl mx-auto leading-relaxed">
+              Moderniza tus procesos mediante automatización, Business Intelligence y agentes inteligentes diseñados para escalar.
+            </p>
+
+            <div className="flex flex-col md:flex-row gap-4 max-w-2xl mx-auto">
+              <input
+                type="email"
+                placeholder="Ingresa tu correo corporativo"
+                className="flex-1 px-6 py-4 rounded-2xl bg-black/40 border border-white/10 outline-none focus:border-cyan-400"
+              />
+
+              <button className="px-8 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 transition text-black font-bold shadow-2xl shadow-cyan-500/30">
+                Agendar Reunión
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-white/10 py-10 px-6 text-white/50">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+          <div>
+            <h3 className="text-white font-bold text-xl mb-2">AI Business Labs</h3>
+            <p>Inteligencia de Negocios & Machine Learning</p>
+          </div>
+
+          <div className="flex gap-6 text-sm">
+            <a href="#" className="hover:text-cyan-400 transition">LinkedIn</a>
+            <a href="#" className="hover:text-cyan-400 transition">GitHub</a>
+            <a href="#" className="hover:text-cyan-400 transition">Contacto</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
